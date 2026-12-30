@@ -1,0 +1,20 @@
+[package]
+name = "dotop-processes"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+publish = false
+license = "AGPL-3.0-only"
+description = "One more column in the list, to sort it by disk, GPU memory, NPU, connections, threads or handles"
+repository = "https://github.com/GualtieriDev/dotop-processes"
+
+[[bin]]
+name = "dotop-module-processes" # the name that dotop looks for
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

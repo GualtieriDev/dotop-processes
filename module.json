@@ -1,0 +1,5 @@
+{
+  "id": "processes",
+  "name": ["Extra column", "Columna extra"],
+  "about": ["One more column in the list, to sort it by disk, GPU memory, NPU, connections, threads or handles", "Una columna más en la lista, para ordenarla por disco, memoria de GPU, NPU, conexiones, hilos o identificadores"]
+}

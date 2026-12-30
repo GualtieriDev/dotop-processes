@@ -1,0 +1,50 @@
+40 8
+link https://github.com/GualtieriDev/dotop-processes
+fill 0 0 40 8 0d131b
+fill 0 0 2 1 16202e
+at 2 0 4a5f80 16202e ▬▬▬▬         ▬▬    ▬▬    
+fill 27 0 2 1 28435b
+at 29 0 6ebeff 28435b ▬▬▬▬ ▼    
+fill 39 0 1 1 16202e
+at 2 1 6ebeff 0d131b ●
+at 4 1 5b6f8f 0d131b ━━━━━━━━
+at 15 1 34455f 0d131b ━━━
+at 21 1 34455f 0d131b ━━━
+fill 27 1 1 1 14243a
+at 28 1 f8756b 14243a ━━━━━━━━━╸ 
+at 2 2 34d399 0d131b ●
+at 4 2 5b6f8f 0d131b ━━━━━━
+at 15 2 34455f 0d131b ━━━
+at 21 2 34455f 0d131b ━━━
+fill 27 2 1 1 14243a
+at 28 2 fa8b48 14243a ━━━━━━━    
+at 2 3 facc15 0d131b ●
+at 4 3 5b6f8f 0d131b ━━━━━━━━━
+at 15 3 34455f 0d131b ━━━
+at 21 3 34455f 0d131b ━━━
+fill 27 3 1 1 14243a
+at 28 3 fb9c35 14243a ━━━━━━     
+at 2 4 f472b6 0d131b ●
+at 4 4 5b6f8f 0d131b ━━━━━
+at 15 4 34455f 0d131b ━━━
+at 21 4 34455f 0d131b ━━━
+fill 27 4 1 1 14243a
+at 28 4 fabd1f 14243a ━━━━       
+at 2 5 a78bfa 0d131b ●
+at 4 5 5b6f8f 0d131b ━━━━━━━
+at 15 5 34455f 0d131b ━━━
+at 21 5 34455f 0d131b ━━━
+fill 27 5 1 1 14243a
+at 28 5 e6cd22 14243a ━━━        
+at 2 6 fb923c 0d131b ●
+at 4 6 5b6f8f 0d131b ━━━━━━
+at 15 6 34455f 0d131b ━━━
+at 21 6 34455f 0d131b ━━━
+fill 27 6 1 1 14243a
+at 28 6 abcf4a 14243a ━━         
+at 2 7 67e8f9 0d131b ●
+at 4 7 5b6f8f 0d131b ━━━━━━━━
+at 15 7 34455f 0d131b ━━━
+at 21 7 34455f 0d131b ━━━
+fill 27 7 1 1 14243a
+at 28 7 6fd171 14243a ━          
